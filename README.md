@@ -11,7 +11,7 @@ I am currently open to **junior developer roles, internships, and clearly scoped
 ## Selected work
 
 ### [IfeSquare](https://github.com/emanncode/ifesquare)
-A daily stock-and-sales ledger for independent retailers. The project includes a Go API, React PWA, SQLite/Turso persistence, offline handling for supported changes, role-based access, and a read-only AI Ledger Investigator for completed ledger days. The product is under active development.
+A daily stock-and-sales ledger for independent retailers. The project has a Go API with 15 REST endpoints and JWT authentication, a React PWA, SQLite/Turso persistence, offline handling for supported changes, role-based access, and a read-only AI Ledger Investigator for completed ledger days. The product is under active development.
 
 ### [UniFlow](https://github.com/emanncode/Uniflow)
 A university coordination platform with an administrative web portal and a React Native mobile application. Built around university data, timetables, course information, and role-based workflows. Some target workflows remain in development.
