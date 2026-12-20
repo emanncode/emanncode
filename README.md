@@ -6,7 +6,7 @@ I build web and mobile applications and work across frontend interfaces, backend
 
 My current working stack includes **React, Next.js, TypeScript, React Native, Expo, Go, PHP, Node.js, SQL, PostgreSQL, MySQL, and Supabase**. I also work with Vue and Tailwind CSS.
 
-I am currently open to **junior developer roles, internships, and clearly scoped paid projects**.
+I am currently open to **developer roles, internships, and clearly scoped paid projects**.
 
 ## Selected work
 
